@@ -379,3 +379,10 @@ section[id], main[id] { scroll-margin-top: 88px; }
     transition-duration: 0.001ms !important;
   }
 }
+
+/* Arabic mode: keep the phone number and email left-to-right so digits do not reverse */
+.lang-ar a[href^="mailto:"],
+.lang-ar a[href^="https://wa.me/"] {
+  direction: ltr;
+  unicode-bidi: isolate;
+}
