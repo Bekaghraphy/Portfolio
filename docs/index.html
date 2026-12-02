@@ -1469,7 +1469,7 @@ const TIMELINE_EVENTS = [{
   end: 100,
   video: ""
 }];
-const VIDEO_TITLES = {"1081231929": "شركة ون", "1093436208": "Saudi-International-Conference-for-OSH '", "1012761186": "شهرزاد الصحافة", "782962222": "Nahed story", "1081226158": "التأمينات الإجتماعية السعودية", "348818970": "Traditional Handmade Fabrics (Ferkka).", "1137725566": "DAY 1 l Global Health Exhibition", "1088303838": "الفيلم الوثائقي \"حكايات الاسطى حراجي القط\"", "697540206": "Kilim Reviving a Forgotten Art", "348850766": "Copper Worker.", "1127837184": "Saudi National Day 2025", "348850143": "Nubia Women Community.", "1141818722": "Last Day with Flow Global Health Exhibition", "815712178": "Promo Al-Hattaba at Cairo Bioaghraphy", "1127838352": "FLOW LAB 360 - Dr.Sulaiman Alhabib", "919167340": "Saudi Foundation Day", "1189702627": "Collage art: Compat Lunch With FLOW", "1189997946": "Journy Joy With Sound & Music &Write", "1189996288": "High Dam Worker Animation", "n4gmpMHBUK4": "مجلة رصيف 81 | حبر ع الرصيف", "DqZM6chIz8c": "جمهورية الفاكهاني | حبر ع الرصيف", "6J3qrLEB6Uw": "هوليود الشرق في بيروت | حبر ع الرصيف", "Lb1WNNI-mJU": "نجيب سرور.. التراجيديا الإنسانية | حبر ع الرصيف", "k-BVul-oCNQ": "عمر الزعني.. موليير الشرق | حبر على الرصيف", "B0KC9WzoYfw": "برنامج حبر ع الرصيف | غزل الجمال.. الفنان والمعماري المصري رمسيس ويصا واصف", "8o3vHHhsed4": "برنامج حبر ع الرصيف | الجغرافي العاشق.. جمال حمدان", "sYUCtAFHbfc": "برنامج حبر ع الرصيف | المفكر حسين مروة", "sz8RTnunR-U": "حكايات عم زين.. على بوابات بيروت | حبر على الرصيف", "bTyCS3wRJBc": "من دروبها العامرة - سوق السلاح", "34fza20tlhA": "\"القاهرة مؤرخة.. إنسيكلوبيديا المدينة\"", "cc5rdSxI6ws": "صحاب الدرب"};
+const VIDEO_TITLES = {"1081231929": "شركة ون", "1093436208": "Saudi International Conference for OSH", "1012761186": "شهرزاد الصحافة", "782962222": "Nahed story", "1081226158": "التأمينات الإجتماعية السعودية", "348818970": "Traditional Handmade Fabrics (Ferkka)", "1137725566": "DAY 1 | Global Health Exhibition", "1088303838": "الفيلم الوثائقي \"حكايات الاسطى حراجي القط\"", "697540206": "Kilim Reviving a Forgotten Art", "348850766": "Copper Worker", "1127837184": "Saudi National Day 2025", "348850143": "Nubia Women Community", "1141818722": "Last Day with Flow Global Health Exhibition", "815712178": "Promo Al-Hattaba at Cairo Bioaghraphy", "1127838352": "FLOW LAB 360 - Dr.Sulaiman Alhabib", "919167340": "Saudi Foundation Day", "1189702627": "Collage art: Compat Lunch With FLOW", "1189997946": "Journy Joy With Sound & Music & Write", "1189996288": "High Dam Worker Animation", "n4gmpMHBUK4": "مجلة رصيف 81 | حبر ع الرصيف", "DqZM6chIz8c": "جمهورية الفاكهاني | حبر ع الرصيف", "6J3qrLEB6Uw": "هوليود الشرق في بيروت | حبر ع الرصيف", "Lb1WNNI-mJU": "نجيب سرور.. التراجيديا الإنسانية | حبر ع الرصيف", "k-BVul-oCNQ": "عمر الزعني.. موليير الشرق | حبر على الرصيف", "B0KC9WzoYfw": "برنامج حبر ع الرصيف | غزل الجمال.. الفنان والمعماري المصري رمسيس ويصا واصف", "8o3vHHhsed4": "برنامج حبر ع الرصيف | الجغرافي العاشق.. جمال حمدان", "sYUCtAFHbfc": "برنامج حبر ع الرصيف | المفكر حسين مروة", "sz8RTnunR-U": "حكايات عم زين.. على بوابات بيروت | حبر على الرصيف", "bTyCS3wRJBc": "من دروبها العامرة - سوق السلاح", "34fza20tlhA": "\"القاهرة مؤرخة.. إنسيكلوبيديا المدينة\"", "cc5rdSxI6ws": "صحاب الدرب"};
 function videoTitle(src, index) {
   const m = String(src).match(/(?:vimeo\.com\/video\/|youtube\.com\/embed\/|youtu\.be\/)([A-Za-z0-9_-]+)/);
   const id = m ? m[1] : '';
@@ -1684,6 +1684,7 @@ function App() {
     className: "flex-1"
   }, /*#__PURE__*/React.createElement("a", {
     href: "index.html",
+    dir: "ltr",
     className: "text-xl font-black tracking-tighter flex items-center gap-2"
   }, /*#__PURE__*/React.createElement("div", {
     className: "w-3 h-3 bg-red-600 rounded-full animate-pulse"
@@ -2413,6 +2414,7 @@ function App() {
     allow: "autoplay; fullscreen",
     allowFullScreen: true
   })))), /*#__PURE__*/React.createElement("footer", {
+    dir: "ltr",
     className: "py-12 text-center opacity-40 text-[9px] font-black tracking-[0.5em] uppercase border-t border-white/5 bg-black"
   }, copy.footer));
 }
